@@ -1,0 +1,9 @@
+install virtual environment for python 10 - py -3.10 -m venv venv
+activate the virtual environment for python 10 - .\venv\Scripts\activate
+pip install streamlit
+pip install SpeechRecognition
+pip install sounddevice
+pip install scipy
+pip install gtts
+pip install librosa
+pip install pydub
